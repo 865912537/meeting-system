@@ -6,3 +6,7 @@ __pycache__/
 *.zip
 dist/
 web/assets/
+
+# 报告与开发记录（不上传）
+*报告.md
+*记录.md
